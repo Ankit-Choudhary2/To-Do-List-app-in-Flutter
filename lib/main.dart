@@ -7,6 +7,8 @@ void main() async {
   //initialize the Hive
   await Hive.initFlutter();
 
+  //open a box
+  await Hive.openBox('myBox');
   runApp(const MyApp());
 }
 
