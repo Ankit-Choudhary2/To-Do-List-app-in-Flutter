@@ -1,0 +1,6 @@
+*.cpp linguist-detectable=false
+*.h linguist-detectable=false
+*.c linguist-detectable=false
+windows/** linguist-detectable=false
+linux/** linguist-detectable=false
+macos/** linguist-detectable=false
